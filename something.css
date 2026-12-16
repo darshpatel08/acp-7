@@ -1,0 +1,22 @@
+h3{
+    color:black;
+    background:white;
+}
+#hello{
+    color:rgb(133, 133, 255);
+    background-color:darkblue;
+}
+#hi{
+    color:rgb(253, 133, 255);
+    background-color:rgb(44, 139, 0);
+}
+*{
+    font-size:20px;
+}
+#hello, h3{
+    text-decoration:underline;
+}
+.hey{
+    color:blue;
+    background-color:hotpink;
+}
